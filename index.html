@@ -1,0 +1,662 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="TitanX Fitness - Luxury gym offering world-class training, high-tech equipment, personal training, and elite fitness programs.">
+    <meta name="keywords" content="TitanX Fitness, luxury gym, elite fitness, personal trainer, workout programs, BMI calculator">
+    <meta name="author" content="TitanX Fitness">
+    <title>TitanX Fitness | Elite Luxury Fitness Club</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;800;900&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Loading Screen -->
+    <div id="loader">
+        <div class="spinner"></div>
+        <h2 class="loader-text">TITAN<span>X</span></h2>
+    </div>
+
+    <!-- Navigation Header -->
+    <header class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#hero" class="brand-logo">TITAN<span>X</span></a>
+            <nav class="nav-links" id="nav-links">
+                <a href="#about" class="nav-item">About</a>
+                <a href="#programs" class="nav-item">Programs</a>
+                <a href="#schedule" class="nav-item">Schedule</a>
+                <a href="#trainers" class="nav-item">Trainers</a>
+                <a href="#calculators" class="nav-item">Tools</a>
+                <a href="#pricing" class="nav-item">Membership</a>
+                <a href="#gallery" class="nav-item">Gallery</a>
+                <a href="#contact" class="nav-item">Contact</a>
+                <a href="#membership-modal" class="btn btn-primary nav-cta">Join Now</a>
+            </nav>
+            <div class="nav-controls">
+                <button id="theme-toggle" class="theme-btn" aria-label="Toggle Theme">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+                <div class="hamburger" id="hamburger">
+                    <span></span><span></span><span></span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Fullscreen Hero Section -->
+    <section id="hero" class="hero-section">
+        <div class="hero-overlay"></div>
+        <video class="hero-video" autoplay loop muted playsinline poster="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?q=80&w=1920">
+            <source src="https://assets.mixkit.co/videos/preview/mixkit-man-runs-on-a-treadmill-in-a-gym-41561-large.mp4" type="video/mp4">
+        </video>
+        <div class="container hero-content animate-on-scroll">
+            <span class="hero-subtitle"><i class="fa-solid fa-bolt icon-blue"></i> REDEFINE YOUR LIMITS</span>
+            <h1 class="hero-title">FORGE YOUR <span>LEGACY</span></h1>
+            <p class="hero-desc">Experience the zenith of athletic training with state-of-the-art facilities, elite private coaches, and tailor-made wellness engineering.</p>
+            <div class="hero-btn-group">
+                <a href="#membership-modal" class="btn btn-primary"><i class="fa-solid fa-fire"></i> Start Free Trial</a>
+                <a href="#programs" class="btn btn-outline"><i class="fa-solid fa-compass"></i> Explore Programs</a>
+            </div>
+        </div>
+        <div class="scroll-down">
+            <a href="#about"><i class="fa-solid fa-chevron-down"></i></a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section section-padding">
+        <div class="container grid grid-2">
+            <div class="about-img-box animate-on-scroll">
+                <img src="https://images.unsplash.com/photo-1540497077202-7c8a3999166f?q=80&w=800" alt="TitanX Gym Interior" class="img-responsive glass-card">
+                <div class="experience-badge glass-card">
+                    <h3>12+</h3>
+                    <p>Years of Excellence</p>
+                </div>
+            </div>
+            <div class="about-text animate-on-scroll">
+                <span class="section-tag">ABOUT TITANX</span>
+                <h2 class="section-title">Where Elite Performance Meets <span>Unrivaled Luxury</span></h2>
+                <p class="section-desc">TitanX Fitness is not just a gym; it is a high-performance sanctuary engineered for visionaries, athletes, and individuals committed to physical dominance.</p>
+                <div class="about-features">
+                    <div class="feature-item">
+                        <i class="fa-solid fa-microchip feature-icon"></i>
+                        <div>
+                            <h4>Smart Biometric Tracking</h4>
+                            <p>Real-time telemetry and metabolic analytics integrated into your routine.</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fa-solid fa-crown feature-icon"></i>
+                        <div>
+                            <h4>VIP Sanctuary Access</h4>
+                            <p>Cryotherapy, infrared saunas, hyperbaric chambers, and private lounges.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services-section section-padding bg-darker">
+        <div class="container text-center">
+            <span class="section-tag">PREMIUM AMENITIES</span>
+            <h2 class="section-title">Engineered For <span>Perfection</span></h2>
+            <div class="grid grid-3 section-margin">
+                <div class="service-card glass-card animate-on-scroll">
+                    <i class="fa-solid fa-dumbbell service-icon"></i>
+                    <h3>Custom Biomechanics</h3>
+                    <p>Custom-crafted Eleiko weightlifting gear and custom-calibrated selectorized machines.</p>
+                </div>
+                <div class="service-card glass-card animate-on-scroll">
+                    <i class="fa-solid fa-temperature-arrow-down service-icon"></i>
+                    <h3>Cryo & Recovery Spa</h3>
+                    <p>Sub-zero cold plunge pools, infrared saunas, and targeted percussion therapy.</p>
+                </div>
+                <div class="service-card glass-card animate-on-scroll">
+                    <i class="fa-solid fa-apple-whole service-icon"></i>
+                    <h3>Precision Nutrition Bar</h3>
+                    <p>Organic protein elixirs, metabolic meals, and custom supplement formulations.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Workout Programs Section -->
+    <section id="programs" class="programs-section section-padding">
+        <div class="container">
+            <div class="text-center">
+                <span class="section-tag">SPECIALIZED TRAINING</span>
+                <h2 class="section-title">Elite <span>Workout Programs</span></h2>
+            </div>
+            <div class="grid grid-3 section-margin">
+                <div class="program-card glass-card animate-on-scroll">
+                    <img src="https://images.unsplash.com/photo-1517838277536-f5f99be501cd?q=80&w=600" alt="Hypertrophy">
+                    <div class="program-content">
+                        <h3>Titan Hypertrophy</h3>
+                        <p>Scientific muscle-building protocols designed to maximize muscle fiber activation.</p>
+                        <a href="#membership-modal" class="link-btn">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="program-card glass-card animate-on-scroll">
+                    <img src="https://images.unsplash.com/photo-1517963879433-6ad2b056d712?q=80&w=600" alt="HIIT & Cardio">
+                    <div class="program-content">
+                        <h3>Velocity HIIT</h3>
+                        <p>High-intensity aerobic conditioning for rapid fat oxidation and endurance.</p>
+                        <a href="#membership-modal" class="link-btn">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="program-card glass-card animate-on-scroll">
+                    <img src="https://images.unsplash.com/photo-1574680096145-d05b474e2155?q=80&w=600" alt="Powerlifting">
+                    <div class="program-content">
+                        <h3>Raw Power & Force</h3>
+                        <p>Heavy compound lifting regimens targeted at absolute power output and stability.</p>
+                        <a href="#membership-modal" class="link-btn">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Class Schedule Section -->
+    <section id="schedule" class="schedule-section section-padding bg-darker">
+        <div class="container">
+            <div class="text-center">
+                <span class="section-tag">WEEKLY CALENDAR</span>
+                <h2 class="section-title">Live <span>Class Schedule</span></h2>
+            </div>
+            <div class="schedule-filter text-center">
+                <button class="filter-btn active" data-day="all">All Days</button>
+                <button class="filter-btn" data-day="mon">Monday</button>
+                <button class="filter-btn" data-day="tue">Tuesday</button>
+                <button class="filter-btn" data-day="wed">Wednesday</button>
+                <button class="filter-btn" data-day="thu">Thursday</button>
+                <button class="filter-btn" data-day="fri">Friday</button>
+            </div>
+            <div class="schedule-table-wrapper glass-card animate-on-scroll">
+                <table class="schedule-table">
+                    <thead>
+                        <tr>
+                            <th>Time</th>
+                            <th>Class Name</th>
+                            <th>Lead Trainer</th>
+                            <th>Intensity</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody id="schedule-body">
+                        <tr data-day="mon">
+                            <td>07:00 AM - 08:00 AM</td>
+                            <td><i class="fa-solid fa-fire icon-blue"></i> Sunrise Crossfit</td>
+                            <td>Alex Vance</td>
+                            <td><span class="badge badge-high">High</span></td>
+                            <td><a href="#membership-modal" class="btn btn-sm">Book</a></td>
+                        </tr>
+                        <tr data-day="mon">
+                            <td>05:00 PM - 06:00 PM</td>
+                            <td><i class="fa-solid fa-child-reaching icon-blue"></i> Power Vinyasa Yoga</td>
+                            <td>Elena Rostova</td>
+                            <td><span class="badge badge-med">Medium</span></td>
+                            <td><a href="#membership-modal" class="btn btn-sm">Book</a></td>
+                        </tr>
+                        <tr data-day="tue">
+                            <td>08:00 AM - 09:00 AM</td>
+                            <td><i class="fa-solid fa-hand-fist icon-blue"></i> Boxing & Conditioning</td>
+                            <td>Marcus Sterling</td>
+                            <td><span class="badge badge-high">Extreme</span></td>
+                            <td><a href="#membership-modal" class="btn btn-sm">Book</a></td>
+                        </tr>
+                        <tr data-day="wed">
+                            <td>06:00 PM - 07:00 PM</td>
+                            <td><i class="fa-solid fa-dumbbell icon-blue"></i> Hypertrophy Chest/Back</td>
+                            <td>Alex Vance</td>
+                            <td><span class="badge badge-high">High</span></td>
+                            <td><a href="#membership-modal" class="btn btn-sm">Book</a></td>
+                        </tr>
+                        <tr data-day="thu">
+                            <td>07:30 AM - 08:30 AM</td>
+                            <td><i class="fa-solid fa-heart-pulse icon-blue"></i> Metabolic Spin</td>
+                            <td>Sarah Chen</td>
+                            <td><span class="badge badge-high">High</span></td>
+                            <td><a href="#membership-modal" class="btn btn-sm">Book</a></td>
+                        </tr>
+                        <tr data-day="fri">
+                            <td>06:00 PM - 07:30 PM</td>
+                            <td><i class="fa-solid fa-person-praying icon-blue"></i> Mobility & Recovery</td>
+                            <td>Elena Rostova</td>
+                            <td><span class="badge badge-low">Low</span></td>
+                            <td><a href="#membership-modal" class="btn btn-sm">Book</a></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trainers Section -->
+    <section id="trainers" class="trainers-section section-padding">
+        <div class="container">
+            <div class="text-center">
+                <span class="section-tag">WORLD-CLASS COACHES</span>
+                <h2 class="section-title">Meet The <span>Master Trainers</span></h2>
+            </div>
+            <div class="grid grid-3 section-margin">
+                <div class="trainer-card glass-card animate-on-scroll">
+                    <div class="trainer-img">
+                        <img src="https://images.unsplash.com/photo-1567013127542-490d757e51fc?q=80&w=600" alt="Marcus Sterling">
+                        <div class="trainer-socials">
+                            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                            <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                            <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+                        </div>
+                    </div>
+                    <div class="trainer-info">
+                        <h3>Marcus Sterling</h3>
+                        <p class="trainer-role">Head Strength & Power Coach</p>
+                        <p class="trainer-bio">Ex-Olympian with 14 years of coaching champion bodybuilders and pro athletes.</p>
+                    </div>
+                </div>
+
+                <div class="trainer-card glass-card animate-on-scroll">
+                    <div class="trainer-img">
+                        <img src="https://images.unsplash.com/photo-1594381898411-846e7d193883?q=80&w=600" alt="Elena Rostova">
+                        <div class="trainer-socials">
+                            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                            <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                            <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+                        </div>
+                    </div>
+                    <div class="trainer-info">
+                        <h3>Elena Rostova</h3>
+                        <p class="trainer-role">Mobility & Yoga Specialist</p>
+                        <p class="trainer-bio">Specializes in injury prevention, biomechanics, and holistic neuromuscular control.</p>
+                    </div>
+                </div>
+
+                <div class="trainer-card glass-card animate-on-scroll">
+                    <div class="trainer-img">
+                        <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=600" alt="Sarah Chen">
+                        <div class="trainer-socials">
+                            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                            <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                            <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+                        </div>
+                    </div>
+                    <div class="trainer-info">
+                        <h3>Sarah Chen</h3>
+                        <p class="trainer-role">HIIT & Metabolic Specialist</p>
+                        <p class="trainer-bio">Master of body recomposition, high-intensity intervals, and athletic endurance.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Fitness Calculators -->
+    <section id="calculators" class="calculators-section section-padding bg-darker">
+        <div class="container">
+            <div class="text-center">
+                <span class="section-tag">SMART ANALYTICS</span>
+                <h2 class="section-title">Interactive <span>Fitness Calculators</span></h2>
+            </div>
+            <div class="grid grid-2 section-margin">
+
+                <!-- BMI Calculator -->
+                <div class="calc-card glass-card animate-on-scroll">
+                    <h3><i class="fa-solid fa-calculator icon-blue"></i> BMI Calculator</h3>
+                    <div class="calc-form">
+                        <div class="input-group">
+                            <label for="bmi-height">Height (cm)</label>
+                            <input type="number" id="bmi-height" placeholder="e.g. 180" required>
+                        </div>
+                        <div class="input-group">
+                            <label for="bmi-weight">Weight (kg)</label>
+                            <input type="number" id="bmi-weight" placeholder="e.g. 75" required>
+                        </div>
+                        <button id="calc-bmi-btn" class="btn btn-primary btn-block">Calculate BMI</button>
+                    </div>
+                    <div id="bmi-result" class="calc-result-box hidden">
+                        <p>Your BMI: <strong id="bmi-val">--</strong></p>
+                        <p>Status: <span id="bmi-status">--</span></p>
+                    </div>
+                </div>
+
+                <!-- Calorie / TDEE Calculator -->
+                <div class="calc-card glass-card animate-on-scroll">
+                    <h3><i class="fa-solid fa-utensils icon-blue"></i> Daily Calorie Calculator</h3>
+                    <div class="calc-form">
+                        <div class="input-group-row">
+                            <div class="input-group">
+                                <label for="cal-age">Age</label>
+                                <input type="number" id="cal-age" placeholder="25">
+                            </div>
+                            <div class="input-group">
+                                <label for="cal-gender">Gender</label>
+                                <select id="cal-gender">
+                                    <option value="male">Male</option>
+                                    <option value="female">Female</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="input-group-row">
+                            <div class="input-group">
+                                <label for="cal-height">Height (cm)</label>
+                                <input type="number" id="cal-height" placeholder="180">
+                            </div>
+                            <div class="input-group">
+                                <label for="cal-weight">Weight (kg)</label>
+                                <input type="number" id="cal-weight" placeholder="75">
+                            </div>
+                        </div>
+                        <div class="input-group">
+                            <label for="cal-activity">Activity Level</label>
+                            <select id="cal-activity">
+                                <option value="1.2">Sedentary (Little/No exercise)</option>
+                                <option value="1.375">Lightly Active (1-3 days/week)</option>
+                                <option value="1.55" selected>Moderately Active (3-5 days/week)</option>
+                                <option value="1.725">Very Active (6-7 days/week)</option>
+                            </select>
+                        </div>
+                        <button id="calc-cal-btn" class="btn btn-primary btn-block">Calculate Calories</button>
+                    </div>
+                    <div id="cal-result" class="calc-result-box hidden">
+                        <p>Maintenance Calories: <strong id="cal-val">--</strong> kcal/day</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Transformation Gallery (Before/After Slider) -->
+    <section class="transformation-section section-padding">
+        <div class="container">
+            <div class="text-center">
+                <span class="section-tag">REAL RESULTS</span>
+                <h2 class="section-title">Client <span>Transformations</span></h2>
+                <p class="section-desc">Drag the slider to reveal incredible physical changes made at TitanX.</p>
+            </div>
+            <div class="ba-slider-container glass-card section-margin animate-on-scroll">
+                <div class="ba-img before-img">
+                    <img src="https://images.unsplash.com/photo-1517838277536-f5f99be501cd?q=80&w=1000" alt="Before">
+                    <span class="ba-label">AFTER</span>
+                </div>
+                <div class="ba-img after-img" id="after-img-box">
+                    <img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?q=80&w=1000" alt="After">
+                    <span class="ba-label">BEFORE</span>
+                </div>
+                <input type="range" min="0" max="100" value="50" class="ba-slider" id="ba-slider-input">
+                <div class="ba-slider-line" id="ba-line"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing / Membership Plans -->
+    <section id="pricing" class="pricing-section section-padding bg-darker">
+        <div class="container">
+            <div class="text-center">
+                <span class="section-tag">MEMBERSHIP TIERS</span>
+                <h2 class="section-title">Invest In Your <span>Ultimate Self</span></h2>
+            </div>
+            <div class="grid grid-3 section-margin">
+
+                <!-- Plan 1 -->
+                <div class="price-card glass-card animate-on-scroll">
+                    <div class="price-header">
+                        <h3>Silver Tier</h3>
+                        <div class="price-val">$99<span>/mo</span></div>
+                    </div>
+                    <ul class="price-features">
+                        <li><i class="fa-solid fa-check icon-blue"></i> Full Gym Floor Access</li>
+                        <li><i class="fa-solid fa-check icon-blue"></i> Locker & Shower Facilities</li>
+                        <li><i class="fa-solid fa-check icon-blue"></i> 2 Group Classes/Month</li>
+                        <li class="disabled"><i class="fa-solid fa-xmark"></i> Cryotherapy & Spa Access</li>
+                        <li class="disabled"><i class="fa-solid fa-xmark"></i> Personal Trainer Assigned</li>
+                    </ul>
+                    <a href="#membership-modal" class="btn btn-outline btn-block">Select Plan</a>
+                </div>
+
+                <!-- Plan 2 (Popular) -->
+                <div class="price-card glass-card popular animate-on-scroll">
+                    <div class="popular-badge">MOST POPULAR</div>
+                    <div class="price-header">
+                        <h3>Gold Titan</h3>
+                        <div class="price-val">$189<span>/mo</span></div>
+                    </div>
+                    <ul class="price-features">
+                        <li><i class="fa-solid fa-check icon-blue"></i> Unlimited 24/7 Access</li>
+                        <li><i class="fa-solid fa-check icon-blue"></i> All Group Classes Included</li>
+                        <li><i class="fa-solid fa-check icon-blue"></i> Cryotherapy & Sauna Access</li>
+                        <li><i class="fa-solid fa-check icon-blue"></i> 1 Monthly PT Session</li>
+                        <li class="disabled"><i class="fa-solid fa-xmark"></i> Dedicated VIP Lounge</li>
+                    </ul>
+                    <a href="#membership-modal" class="btn btn-primary btn-block">Select Plan</a>
+                </div>
+
+                <!-- Plan 3 -->
+                <div class="price-card glass-card animate-on-scroll">
+                    <div class="price-header">
+                        <h3>Black VIP</h3>
+                        <div class="price-val">$349<span>/mo</span></div>
+                    </div>
+                    <ul class="price-features">
+                        <li><i class="fa-solid fa-check icon-blue"></i> All Gold Benefits Included</li>
+                        <li><i class="fa-solid fa-check icon-blue"></i> Weekly Personal Coaching</li>
+                        <li><i class="fa-solid fa-check icon-blue"></i> Custom Metabolic Nutrition Plan</li>
+                        <li><i class="fa-solid fa-check icon-blue"></i> Unlimited Recovery Spa & Cryo</li>
+                        <li><i class="fa-solid fa-check icon-blue"></i> Private VIP Suite & Concierge</li>
+                    </ul>
+                    <a href="#membership-modal" class="btn btn-outline btn-block">Select Plan</a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Masonry Gallery with Lightbox -->
+    <section id="gallery" class="gallery-section section-padding">
+        <div class="container">
+            <div class="text-center">
+                <span class="section-tag">ATMOSPHERE</span>
+                <h2 class="section-title">The TitanX <span>Sanctuary</span></h2>
+            </div>
+            <div class="masonry-gallery section-margin animate-on-scroll">
+                <div class="gallery-item"><img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?q=80&w=800" alt="Gallery 1"></div>
+                <div class="gallery-item"><img src="https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?q=80&w=800" alt="Gallery 2"></div>
+                <div class="gallery-item"><img src="https://images.unsplash.com/photo-1571902943202-507ec2618e8f?q=80&w=800" alt="Gallery 3"></div>
+                <div class="gallery-item"><img src="https://images.unsplash.com/photo-1593079831268-3381b0db4a77?q=80&w=800" alt="Gallery 4"></div>
+                <div class="gallery-item"><img src="https://images.unsplash.com/photo-1574680096145-d05b474e2155?q=80&w=800" alt="Gallery 5"></div>
+                <div class="gallery-item"><img src="https://images.unsplash.com/photo-1517838277536-f5f99be501cd?q=80&w=800" alt="Gallery 6"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox-modal" class="lightbox">
+        <span class="lightbox-close">&times;</span>
+        <img class="lightbox-content" id="lightbox-img" alt="Enlarged gallery view">
+    </div>
+
+    <!-- Testimonials Slider -->
+    <section class="testimonial-section section-padding bg-darker">
+        <div class="container text-center">
+            <span class="section-tag">TESTIMONIALS</span>
+            <h2 class="section-title">What Our <span>Members Say</span></h2>
+            <div class="testimonial-slider-container section-margin glass-card animate-on-scroll">
+                <div class="testimonial-track" id="testimonial-track">
+                    <div class="testimonial-slide">
+                        <i class="fa-solid fa-quote-left quote-icon"></i>
+                        <p class="testimonial-text">"TitanX changed my entire mindset. The facilities are immaculate, and the coaching team pushes you beyond what you thought possible."</p>
+                        <h4>David K.</h4>
+                        <span>Tech Founder</span>
+                    </div>
+                    <div class="testimonial-slide">
+                        <i class="fa-solid fa-quote-left quote-icon"></i>
+                        <p class="testimonial-text">"The recovery spa alone is worth the Black VIP membership. Infrared sauna and cold plunge after heavy deadlifts is pure heaven."</p>
+                        <h4>Samantha L.</h4>
+                        <span>Pro Athlete</span>
+                    </div>
+                    <div class="testimonial-slide">
+                        <i class="fa-solid fa-quote-left quote-icon"></i>
+                        <p class="testimonial-text">"Sleek environment, scientific programming, and zero clutter. Hands down the highest quality gym in the city."</p>
+                        <h4>Robert M.</h4>
+                        <span>Executive</span>
+                    </div>
+                </div>
+                <div class="slider-controls">
+                    <button id="prev-test" class="slider-btn"><i class="fa-solid fa-chevron-left"></i></button>
+                    <button id="next-test" class="slider-btn"><i class="fa-solid fa-chevron-right"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section section-padding">
+        <div class="container">
+            <div class="text-center">
+                <span class="section-tag">FREQUENT QUESTIONS</span>
+                <h2 class="section-title">Got <span>Questions?</span></h2>
+            </div>
+            <div class="faq-accordion section-margin animate-on-scroll">
+                <div class="faq-item glass-card">
+                    <div class="faq-header">
+                        <h3>What are your opening hours?</h3>
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-body">
+                        <p>Gold and Black VIP members enjoy 24/7 keycard access. Standard gym floor staffed hours are Monday–Sunday from 5:00 AM to 11:00 PM.</p>
+                    </div>
+                </div>
+                <div class="faq-item glass-card">
+                    <div class="faq-header">
+                        <h3>Can I request a complimentary trial session?</h3>
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-body">
+                        <p>Yes, we offer a complimentary 1-day day pass for prospective members. You can register via our online membership modal.</p>
+                    </div>
+                </div>
+                <div class="faq-item glass-card">
+                    <div class="faq-header">
+                        <h3>Are personal training sessions included?</h3>
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-body">
+                        <p>Gold members receive 1 complimentary assessment monthly, while Black VIP members get weekly dedicated personal coaching sessions.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location & Contact Section -->
+    <section id="contact" class="contact-section section-padding bg-darker">
+        <div class="container">
+            <div class="text-center">
+                <span class="section-tag">GET IN TOUCH</span>
+                <h2 class="section-title">Visit The <span>TitanX Hub</span></h2>
+            </div>
+            <div class="grid grid-2 section-margin">
+                <div class="contact-info glass-card animate-on-scroll">
+                    <h3>Contact Details</h3>
+                    <p><i class="fa-solid fa-location-dot icon-blue"></i> 100 Titan Way, Cyber City, NY 10001</p>
+                    <p><i class="fa-solid fa-phone icon-blue"></i> +1 (800) 555-TITANX</p>
+                    <p><i class="fa-solid fa-envelope icon-blue"></i> concierge@titanxfitness.com</p>
+                    
+                    <h4 style="margin-top: 1.5rem;">Hours of Operation</h4>
+                    <p>Staffed Hours: 05:00 AM - 11:00 PM</p>
+                    <p>VIP Access: 24 Hours / 7 Days</p>
+
+                    <div class="contact-socials">
+                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                        <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                    </div>
+                </div>
+
+                <div class="map-wrapper glass-card animate-on-scroll">
+                    <iframe title="Gym Location" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d193595.15830869428!2d-74.11976397304603!3d40.69766374874431!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c24fa5d33f083b%3A0xc80b8f06e177fe62!2sNew%20York%2C%20NY!5e0!3m2!1sen!2sus!4v1680000000000!5m2!1sen!2sus" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <a href="#hero" class="brand-logo">TITAN<span>X</span></a>
+                <p>The premier luxury fitness sanctuary for high achievers.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <a href="#about">About</a>
+                <a href="#programs">Programs</a>
+                <a href="#pricing">Membership</a>
+                <a href="#contact">Contact</a>
+            </div>
+            <div class="footer-newsletter">
+                <h4>Join Our Newsletter</h4>
+                <div class="newsletter-form">
+                    <input type="email" placeholder="Enter your email">
+                    <button class="btn btn-primary"><i class="fa-solid fa-paper-plane"></i></button>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom text-center">
+            <p>&copy; 2026 TitanX Fitness. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Membership Registration Modal -->
+    <div id="membership-modal" class="modal">
+        <div class="modal-content glass-card">
+            <span class="modal-close">&times;</span>
+            <h2 class="text-center">Join <span>TitanX</span></h2>
+            <p class="text-center" style="margin-bottom: 1.5rem; color: var(--text-muted);">Take the first step toward elite transformation.</p>
+            <form id="registration-form">
+                <div class="input-group">
+                    <label for="reg-name">Full Name</label>
+                    <input type="text" id="reg-name" placeholder="John Doe" required>
+                </div>
+                <div class="input-group">
+                    <label for="reg-email">Email Address</label>
+                    <input type="email" id="reg-email" placeholder="john@example.com" required>
+                </div>
+                <div class="input-group">
+                    <label for="reg-phone">Phone Number</label>
+                    <input type="tel" id="reg-phone" placeholder="+1 (555) 000-0000" required>
+                </div>
+                <div class="input-group">
+                    <label for="reg-plan">Select Membership Tier</label>
+                    <select id="reg-plan">
+                        <option value="silver">Silver Tier ($99/mo)</option>
+                        <option value="gold" selected>Gold Titan ($189/mo)</option>
+                        <option value="vip">Black VIP ($349/mo)</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn btn-primary btn-block">Submit Application</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/15550000000" class="whatsapp-float" target="_blank" aria-label="Contact on WhatsApp">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <!-- JavaScript Script -->
+    <script src="script.js"></script>
+</body>
+</html>
